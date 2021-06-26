@@ -3,4 +3,4 @@
 1. xxxx
 2. yyyy
 
-luego npm 'install'
+luego `npm install`
